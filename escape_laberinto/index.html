@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Escape del Laberinto</title>
+    <!-- Enlazamos el CSS externo para separar diseño y programación. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general: centra el título, las instrucciones y el canvas. -->
+    <div id="game-container">
+        <h1>Escape del Laberinto</h1>
+        <p>Encuentra la llave amarilla y llega a la puerta verde. Evita a los guardias rojos.</p>
+        <!-- El canvas es una cuadrícula de 800x600 donde se dibuja el laberinto. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Aquí se carga la lógica del juego: mapa, movimiento, enemigos y victoria. -->
+    <script src="game.js"></script>
+</body>
+</html>

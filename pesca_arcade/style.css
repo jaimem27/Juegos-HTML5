@@ -1,0 +1,47 @@
+/* Reset básico: hace que los tamaños sean más previsibles. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Centramos el juego y usamos un color de fondo de mar. */
+body {
+    background-color: #083344;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+/* Contenedor del título, explicación y canvas. */
+#game-container {
+    text-align: center;
+}
+
+/* Título principal. */
+h1 {
+    margin-bottom: 10px;
+    color: #67e8f9;
+}
+
+/* Instrucciones del juego. */
+p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: #bae6fd;
+}
+
+/* Canvas responsive: mantiene el tamaño interno de 800x600, pero se adapta si falta espacio. */
+canvas {
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    background-color: #0e7490;
+    border: 4px solid #155e75;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}

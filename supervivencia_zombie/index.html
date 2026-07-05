@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Supervivencia Zombie</title>
+    <!-- Archivo CSS con el aspecto visual de la página y del canvas. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general: mantiene juntos título, explicación y área de juego. -->
+    <div id="game-container">
+        <h1>Supervivencia Zombie</h1>
+        <p>Usa WASD o flechas para moverte. Huye de los zombies y recoge botiquines verdes para recuperar vidas.</p>
+        <!-- JavaScript dibuja y actualiza toda la partida dentro de este canvas. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- La lógica se carga al final para asegurar que el canvas ya existe. -->
+    <script src="game.js"></script>
+</body>
+</html>

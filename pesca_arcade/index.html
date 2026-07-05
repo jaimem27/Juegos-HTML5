@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pesca Arcade</title>
+    <!-- Enlazamos los estilos externos para no mezclar diseño con lógica. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general del juego: título, instrucciones y canvas. -->
+    <div id="game-container">
+        <h1>Pesca Arcade</h1>
+        <p>Muévete con A/D o flechas. Recoge peces y monedas, evita basura y bombas. Tienes 60 segundos.</p>
+        <!-- En este canvas se dibujan la barca y los objetos que caen. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Cargamos el archivo JavaScript que contiene las reglas del juego. -->
+    <script src="game.js"></script>
+</body>
+</html>

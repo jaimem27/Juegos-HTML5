@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. Aquí se monta canvas + panel de chat. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego - Comecocos</title>
+    <!-- El diseño visual está separado en style.css. -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Envoltorio de toda la página del juego. -->
+    <div class="pagina-juego">
+
+        <!-- Cabecera informativa, no contiene lógica del juego. -->
+        <header class="cabecera-juego">
+            <h1>Recolector de gemas</h1>
+            <p class="subtitulo">
+                Juego HTML5 + WebSockets + Chat en tiempo real
+            </p>
+        </header>
+
+        <!-- Layout principal: canvas a la izquierda y chat a la derecha. -->
+        <main class="contenedor-juego">
+
+            <section class="zona-canvas">
+                <!-- El juego se dibuja dentro de este lienzo con JavaScript. -->
+                <canvas id="gameCanvas" width="800" height="550"></canvas>
+
+                <p class="texto-ayuda">
+                    Usa <strong>W A S D</strong> para moverte. 
+                    Abre dos pestañas para probar dos jugadores en el mismo PC.
+                </p>
+            </section>
+
+            <!-- Panel lateral que se usa para mostrar y enviar mensajes de chat. -->
+            <aside class="panel-chat">
+
+                <div class="chat-cabecera">
+                    <h2>Chat</h2>
+                    <p>Comunicación entre jugadores</p>
+                </div>
+
+                <div id="estadoConexion" class="estado-conexion">
+                    Desconectado
+                </div>
+
+                <div id="jugadoresOnline" class="jugadores-online">
+                    Jugadores online: 0
+                </div>
+
+                <!-- Aquí JavaScript irá añadiendo mensajes recibidos del servidor. -->
+                <div id="mensajesChat" class="mensajes-chat">
+                    <div class="mensaje-sistema">
+                        Conecta el servidor para empezar a chatear.
+                    </div>
+                </div>
+
+                <!-- Formulario del chat: input para escribir y botón para enviar. -->
+                <form id="formChat" class="form-chat">
+                    <input 
+                        type="text" 
+                        id="inputChat" 
+                        placeholder="Escribe un mensaje..."
+                        autocomplete="off"
+                    >
+                    <button type="submit">Enviar</button>
+                </form>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <!-- Lógica del juego, animaciones, colisiones, chat y WebSocket. -->
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+/* Reset básico: evita márgenes por defecto y hace más fácil calcular tamaños. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Centramos todo el juego en pantalla y damos estilo general a la página. */
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* El contenedor solo alinea el texto y el canvas al centro. */
+#game-container {
+    text-align: center;
+}
+
+/* Color destacado para el título del juego. */
+h1 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+/* Texto de instrucciones debajo del título. */
+p {
+    margin-bottom: 20px;
+    color: #94a3b8;
+}
+
+/* Aspecto visual del lienzo donde se dibuja el juego. */
+canvas {
+    background-color: #1e293b;
+    border: 4px solid #334155;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}

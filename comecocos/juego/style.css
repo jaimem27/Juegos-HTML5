@@ -1,0 +1,279 @@
+/* Reset básico: elimina márgenes y hace que width/height incluyan padding y borde. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general de la página del juego. */
+body {
+    min-width: 100px;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, rgba(255, 195, 63, 0.15), transparent 35%),
+        #000000;
+    color: rgb(253, 169, 0);
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor principal que coloca todo en columna. */
+.pagina-juego {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cabecera superior con título y subtítulo. */
+.cabecera-juego {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/* Título con sombra para aspecto arcade. */
+h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+    color: #ffcc33;
+    text-shadow: 0 0 10px rgba(255, 204, 51, 0.7);
+    letter-spacing: 2px;
+}
+
+/* Texto secundario debajo del título. */
+.subtitulo {
+    font-size: 16px;
+    color: #ffe08a;
+    opacity: 0.9;
+}
+
+/* Layout principal: juego y chat colocados uno al lado del otro. */
+.contenedor-juego {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Columna del canvas y la ayuda. */
+.zona-canvas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Lienzo donde JavaScript pinta el juego. */
+canvas {
+    background-color: #222;
+    border: 5px solid #ffc33f;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 15px rgba(255, 204, 51, 0.6),
+        0 0 30px rgba(255, 140, 0, 0.25);
+
+    display: block;
+}
+
+/* Texto de ayuda bajo el canvas. */
+.texto-ayuda {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 14px;
+
+    font-size: 17px;
+    color: #e5da00;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid rgba(224, 173, 20, 0.3);
+    text-align: center;
+}
+
+/* Panel lateral del chat. */
+
+.panel-chat {
+    width: 320px;
+    height: 560px;
+
+    background:
+        linear-gradient(180deg, rgba(45, 31, 5, 0.98), rgba(12, 12, 12, 0.98));
+    border: 5px solid #ffc33f;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 15px rgba(255, 204, 51, 0.45),
+        inset 0 0 20px rgba(0, 0, 0, 0.6);
+
+    padding: 14px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera interna del panel de chat. */
+.chat-cabecera {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 195, 63, 0.35);
+    margin-bottom: 10px;
+}
+
+/* Título del panel de chat. */
+.chat-cabecera h2 {
+    color: #ffcc33;
+    font-size: 28px;
+    text-shadow: 0 0 8px rgba(255, 204, 51, 0.5);
+}
+
+/* Descripción pequeña del chat. */
+.chat-cabecera p {
+    color: #ffe08a;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Estado visual cuando el servidor todavía no está conectado. */
+.estado-conexion {
+    background-color: rgba(127, 29, 29, 0.65);
+    color: #fecaca;
+    border: 1px solid rgba(248, 113, 113, 0.5);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Esta clase se añade con JavaScript cuando la conexión funciona. */
+.estado-conexion.conectado {
+    background-color: rgba(20, 83, 45, 0.65);
+    color: #bbf7d0;
+    border-color: rgba(74, 222, 128, 0.5);
+}
+
+/* Caja que muestra cuántos jugadores hay conectados. */
+.jugadores-online {
+    background-color: rgba(30, 64, 175, 0.45);
+    color: #bfdbfe;
+    border: 1px solid rgba(96, 165, 250, 0.4);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Zona desplazable donde se van acumulando los mensajes. */
+.mensajes-chat {
+    flex: 1;
+    overflow-y: auto;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 195, 63, 0.25);
+    border-radius: 10px;
+
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Estilo de cada mensaje recibido por chat. */
+.mensaje-chat {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-left: 3px solid #ffcc33;
+    border-radius: 6px;
+
+    padding: 8px;
+    margin-bottom: 8px;
+
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.35;
+    word-wrap: break-word;
+}
+
+/* Nombre del jugador dentro de cada mensaje. */
+.mensaje-chat strong {
+    color: #ffcc33;
+}
+
+/* Hora del mensaje. */
+.mensaje-chat span {
+    color: #a3a3a3;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* Mensaje inicial/informativo del sistema. */
+.mensaje-sistema {
+    color: #d4d4d4;
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+/* Formulario: input + botón en una fila. */
+.form-chat {
+    display: flex;
+    gap: 8px;
+}
+
+/* Campo donde el jugador escribe el mensaje. */
+.form-chat input {
+    flex: 1;
+    min-width: 0;
+
+    background-color: #111827;
+    color: white;
+
+    border: 1px solid rgba(255, 195, 63, 0.45);
+    border-radius: 8px;
+
+    padding: 10px;
+    outline: none;
+}
+
+/* Estado visual cuando el input está seleccionado. */
+.form-chat input:focus {
+    border-color: #ffcc33;
+    box-shadow: 0 0 8px rgba(255, 204, 51, 0.35);
+}
+
+/* Botón para enviar mensajes. */
+.form-chat button {
+    background-color: #ffb703;
+    color: #1f1300;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 10px 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Cambio de color al pasar el ratón por encima. */
+.form-chat button:hover {
+    background-color: #ffcc33;
+}
+
+/* Responsive sencillo: si no cabe en horizontal, el chat baja debajo del canvas. */
+@media (max-width: 1150px) {
+    .contenedor-juego {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .panel-chat {
+        width: 800px;
+        max-width: 100%;
+        height: 320px;
+    }
+
+    canvas {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,42 @@
+/* Reset básico: quitamos márgenes por defecto del navegador. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* La página usa flexbox para centrar el juego en la pantalla. */
+body {
+    background-color: #1e1b4b;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor que centra título, texto y canvas. */
+#game-container {
+    text-align: center;
+}
+
+/* Título principal del juego. */
+h1 {
+    margin-bottom: 10px;
+    color: #a78bfa;
+}
+
+/* Instrucciones del juego. */
+p {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+/* El canvas es la zona jugable donde JavaScript dibuja el laberinto. */
+canvas {
+    background-color: #312e81;
+    border: 4px solid #4338ca;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}

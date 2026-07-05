@@ -1,0 +1,47 @@
+/* Reset básico: ayuda a que el diseño se vea igual en distintos navegadores. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* La página completa centra el juego vertical y horizontalmente. */
+body {
+    background-color: #111827;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+/* Contenedor del título, instrucciones y canvas. */
+#game-container {
+    text-align: center;
+}
+
+/* Título principal del juego. */
+h1 {
+    margin-bottom: 10px;
+    color: #c084fc;
+}
+
+/* Texto breve con controles y objetivo. */
+p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    color: #d1d5db;
+}
+
+/* El canvas mantiene proporción y se adapta al ancho disponible. */
+canvas {
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    background-color: #1f2937;
+    border: 4px solid #4b5563;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}

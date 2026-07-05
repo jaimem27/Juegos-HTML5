@@ -1,0 +1,9 @@
+{
+  "name": "comecocos-servidor",
+  "version": "1.0.0",
+  "description": "Servidor local para el chat y el modo multijugador del juego Comecocos. JSON no permite comentarios, por eso esta explicación va en description.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

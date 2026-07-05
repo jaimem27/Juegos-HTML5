@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Arena de Monstruos</title>
+    <!-- Enlazamos los estilos externos para mantener el HTML limpio. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general: título, instrucciones y zona de juego. -->
+    <div id="game-container">
+        <h1>Arena de Monstruos</h1>
+        <p>Muévete con WASD o flechas. Dispara con Espacio y sobrevive a las oleadas de monstruos.</p>
+        <!-- En este canvas se dibujan jugador, disparos, enemigos y HUD. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Archivo con toda la programación del juego. -->
+    <script src="game.js"></script>
+</body>
+</html>

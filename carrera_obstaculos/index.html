@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrera de Obstáculos</title>
+    <!-- El CSS controla colores, centrado, bordes y tamaño responsive. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general: agrupa toda la interfaz visible de la página. -->
+    <div id="game-container">
+        <h1>Carrera de Obstáculos</h1>
+        <p>Usa A/D o flechas para esquivar los obstáculos. Cada segundo suma distancia y cada obstáculo esquivado da puntos.</p>
+        <!-- El canvas es la carretera donde JavaScript dibuja jugador y obstáculos. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Este script contiene movimiento, colisiones, puntuación y game loop. -->
+    <script src="game.js"></script>
+</body>
+</html>

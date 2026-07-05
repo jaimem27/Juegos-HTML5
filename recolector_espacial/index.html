@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Documento HTML principal del juego. El navegador empieza leyendo este archivo. -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recolector Espacial</title>
+    <!-- Enlazamos el archivo de estilos. Aquí están colores, tamaños y centrado. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor general: agrupa título, instrucciones y zona de juego. -->
+    <div id="game-container">
+        <h1>Recolector Espacial</h1>
+        <p>Usa las flechas para moverte. Recoge los cristales azules y esquiva los meteoritos rojos. ¡Tienes 60 segundos!</p>
+        <!-- El canvas es el lienzo donde JavaScript dibuja jugador, cristales y meteoritos. -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <!-- Cargamos la lógica al final para que el canvas ya exista cuando game.js se ejecute. -->
+    <script src="game.js"></script>
+</body>
+</html>
